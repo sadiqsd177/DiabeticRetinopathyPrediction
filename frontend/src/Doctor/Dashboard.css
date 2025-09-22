@@ -1,0 +1,300 @@
+.dashboard-container {
+  min-height: 100vh;
+  background-color: #f7fafc;
+}
+
+.dashboard-nav {
+  background: white;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  padding: 16px;
+}
+
+.nav-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dashboard-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #2d3748;
+}
+
+.logout-button {
+  background: #e53e3e;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.logout-button:hover {
+  background: #c53030;
+}
+
+.dashboard-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+@media (min-width: 1024px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: #2d3748;
+}
+
+.card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.table {
+  width: 100%;
+}
+
+.table-header {
+  background: #f7fafc;
+}
+
+.table-header th {
+  padding: 12px 16px;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 500;
+  color: #718096;
+  text-transform: uppercase;
+}
+
+.table-body {
+  border-top: 1px solid #e2e8f0;
+}
+
+.table-row {
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.table-row.selected {
+  background: #ebf8ff;
+}
+
+.table-cell {
+  padding: 16px;
+  white-space: nowrap;
+}
+
+.table-cell.font-medium {
+  font-weight: 500;
+}
+
+.table-cell.text-gray {
+  color: #718096;
+  font-size: 14px;
+}
+
+.view-details-button {
+  color: #3182ce;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.view-details-button:hover {
+  color: #2c5282;
+}
+
+.predictions-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  padding: 16px;
+}
+
+.predictions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.prediction-item {
+  border-left: 4px solid #3182ce;
+  padding-left: 16px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.prediction-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.prediction-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.patient-name {
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.severity-text {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.prediction-date {
+  font-size: 12px;
+  color: #718096;
+}
+
+.severity-badge {
+  padding: 4px 8px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+.severity-green {
+  background: #c6f6d5;
+  color: #22543d;
+}
+
+.severity-yellow {
+  background: #faf089;
+  color: #744210;
+}
+
+.severity-orange {
+  background: #fed7aa;
+  color: #9c4221;
+}
+
+.severity-red {
+  background: #fed7d7;
+  color: #742a2a;
+}
+
+.severity-purple {
+  background: #e9d8fd;
+  color: #553c9a;
+}
+
+.feedback-text {
+  font-size: 14px;
+  color: #4a5568;
+  margin-top: 4px;
+}
+
+.no-predictions {
+  color: #718096;
+  text-align: center;
+  padding: 32px 0;
+}
+
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-size: 18px;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+}
+
+.modal-content {
+  background: white;
+  border-radius: 8px;
+  padding: 24px;
+  max-width: 672px;
+  width: 100%;
+  margin: 16px;
+  max-height: 384px;
+  overflow-y: auto;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.modal-title {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.modal-close {
+  color: #718096;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.modal-close:hover {
+  color: #4a5568;
+}
+
+.modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.patient-info {
+  margin-top: 16px;
+}
+
+.patient-info h4 {
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.prediction-history {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.prediction-history-item {
+  background: #f7fafc;
+  padding: 12px;
+  border-radius: 4px;
+}
+
+.no-patient-predictions {
+  color: #718096;
+}

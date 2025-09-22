@@ -1,0 +1,13 @@
+Django==5.2.6
+djangorestframework
+djangorestframework-simplejwt
+django-cors-headers
+mongoengine
+python-dotenv
+numpy
+joblib
+pillow
+tensorflow
+scikit-learn
+lightgbm
+pandas
